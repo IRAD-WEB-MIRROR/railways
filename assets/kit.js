@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Ishkana",
-   "kh1": "Ministrlikter jana temir jol 2027-jyl üchün sekizge cheyin aiyl charba jük punktun üyrönüp jatat",
-   "kh2": "2026/27-jılkı kısh: temir jol dayardıktı bütürdü",
-   "kh3": "Kıshkı ubakıt: 1-noyabrdan tartıp Akjolgo kechki poyezddor erterek"
+   "kh1": "Irad Temir Jolu 2027-jyly 6,5 million tonna jük tashuuny plandap jatat",
+   "kh2": "Ministrlikter jana temir jol 2027-jyl üchün sekizge cheyin aiyl charba jük punktun üyrönüp jatat",
+   "kh3": "2026/27-jılkı kısh: temir jol dayardıktı bütürdü"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "Предприятие",
-   "kh1": "Министерства и железная дорога прорабатывают до восьми сельскохозяйственных грузовых пунктов на 2027 год",
-   "kh2": "Зима 2026/27: дорога завершила подготовку",
-   "kh3": "Зимнее расписание: с 1 ноября вечерние пригородные поезда на Акжол раньше"
+   "kh1": "«Ирад Темир Жолу» планирует перевезти в 2027 году 6,5 млн тонн грузов",
+   "kh2": "Министерства и железная дорога прорабатывают до восьми сельскохозяйственных грузовых пунктов на 2027 год",
+   "kh3": "Зима 2026/27: дорога завершила подготовку"
   }
  }
 });
